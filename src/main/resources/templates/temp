@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>$$TITLE$$</title>
+<!-- $$OTHER_HEADERS$$ -->
+<script type="text/javascript" src="$$CONTEXT_PATH$$/resources/js/jquery-1.10.2.js"></script>
+<link rel="stylesheet" href="$$CONTEXT_PATH$$/resources/css/bootstrap.min.css">
+
+  <link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js"></script>
+  <script src="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
+
+<script type="text/javascript">
+
+	
+</script>
+
+</head>
+<body>
+
+	<form action="/formload.do" id="form-1">
+
+		<div style="text-align: center; width: 100%;">
+			<h4>$$TITLE$$</h4>
+		</div>
+
+		<div style="width: 70%; margin-left: auto; margin-right: auto;">
+
+			<table class="table table-striped table-bordered table-hover table-condensed">
+
+			$$LISTHEADER$$
+
+			</display:table>
+		</div>
+
+			<input type="hidden" name="form_id" value="$$FORM_ID$$">
+			
+			<input type="hidden" name="id" value="$$ID$$">
+
+		
+
+
+	</form>
+
+</body>

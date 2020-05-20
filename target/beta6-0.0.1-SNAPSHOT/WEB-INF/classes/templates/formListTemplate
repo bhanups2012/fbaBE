@@ -1,0 +1,90 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+	pageEncoding="utf-8"%>
+<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core"%>
+<%@ taglib prefix="display" uri="http://displaytag.sf.net"%>
+<%@ taglib uri="http://www.springframework.org/tags/form" prefix="form"%>
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>$$TITLE$$</title>
+<!-- $$OTHER_HEADERS$$ -->
+
+<script src="<c:url value="/resources/js/jquery-3.1.0.js" />"></script>
+
+<script src="<c:url value="/resources/js/jquery-ui-1.10.4.min.js" />"></script>
+
+<script src="<c:url value="/resources/js/bootstrap.min.js" />"></script>
+
+<link href="<c:url value="/resources/css/bootstrap.min.css" />"
+	rel="stylesheet">
+
+<link href="<c:url value="/resources/css/header.css" />"
+	rel="stylesheet">
+
+
+<script type="text/javascript">
+	$(function() {
+		$("#search_id")
+				.click(
+						function() {
+							var formID = $('#form_id').val();
+							$("#opration").val("10");
+							document.getElementById('formMapper').action = '${pageContext.request.contextPath}/list_Load.jsf?id=0';
+							document.getElementById('formMapper').submit();
+						});
+	});
+</script>
+
+</head>
+
+<body>
+	<%@ include file="/WEB-INF/view/userHomeHeader.jsp"%>
+	</br>
+	<form:form styleId="form-one" modelAttribute="formMapper">
+
+		<div style="width: 70%; margin-left: auto; margin-right: auto;">
+			<table style="width: 100%;"
+				class='table table-striped table-bordered table-hover table-condensed'
+				style='height: 100%; width:500px'>
+				<tr>
+					<c:forEach items="${formMapper.searchFilter}"
+						var="searchFilterbean"  varStatus= "counter">
+						<c:if test="${counter.count%5=='0'}">
+				</tr>
+				<tr>
+					</c:if>
+					<td><b><i>${searchFilterbean.value}</i></b></td>
+					<td><input type="text" name='${searchFilterbean.value}'
+						style='width: 100px; height: 30px;'></td>
+					</c:forEach>
+				<tr>
+					<td colspan="5" style="text-align: center;"><input
+						type="button" class="btn btn-primary " id="search_id"
+						value="Search Data"></td>
+				</tr>
+			</table>
+		</div>
+		<div style="text-align: center; width: 100%;">
+			<h4>$$TITLE$$</h4>
+		</div>
+
+		<div style="width: 70%; margin-left: auto; margin-right: auto;">
+
+			<display:table style="width:100%;" name="${formMapper.objListForm}"
+				pagesize="10" uid="objListFormInfo" requestURI="" export="true"
+				class="table table-striped table-bordered table-hover table-condensed">
+					$$LISTHEADER$$
+ 		 <display:setProperty name="export.excel.filename" value="export.xls" />
+
+			</display:table>
+
+		</div>
+
+		<input type="hidden" name="bhanu" value="$$FORM_ID$$" id="form_id">
+		<input type="hidden" name="id" id="id">
+		<input type="hidden" name="opration" id="opration">
+
+	</form:form>
+
+</body>

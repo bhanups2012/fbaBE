@@ -1,0 +1,51 @@
+
+ <script src="$$CONTEXT_PATH$$/resources/vendor/jquery/jquery.slim.js"></script>
+ <link href="$$CONTEXT_PATH$$/resources/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+ <script src="$$CONTEXT_PATH$$/resources/vendor/jquery/jquery.min.js" ></script>
+ <script src="$$CONTEXT_PATH$$/resources/vendor/bootstrap/js/bootstrap.min.js"></script>
+  <link href="$$CONTEXT_PATH$$/resources/css/header/userHomeHeader.css" rel="stylesheet">
+</head>
+<body>
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark static-top" style="height: 60px;">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+          <img src="resources/vendor/bootstrap/img/logo.png" alt="" class='imgId'>
+        </a><p id="nameLogoID">Feedback.com </p>
+      <ul class="navbar-nav ml-auto">
+         
+         <li class="nav-item">
+        	 <a  class="nav-link" href="welcomeUser.jsf">Home</a>
+         </li>
+       
+        <li class="nav-item" >
+            <div class="btn-group">
+  				<button type="button" style="background-color:#343a40 ; border-color:#343a40 ; color:rgba(255,255,255,.5) ;" class="btn btn-secondary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Form</button>
+  				<div class="dropdown-menu dropdown-menu-right" >
+			      <a class="dropdown-item" href="createForm.jsf">Create Form </a>
+			     <a class="dropdown-item" href="formlist_pre.jsf">List Form</a>
+			  </div>
+		  </div>
+        </li>
+        <li class="nav-item">
+        <div class="btn-group">
+  				<button type="button" style="background-color:#343a40 ; border-color:#343a40 ; color:rgba(255,255,255,.5) ;" class="btn btn-secondary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Profile</button>
+  				<div class="dropdown-menu dropdown-menu-right" >
+			     <a class="dropdown-item" href="#">My Profile </a>
+			     <a class="dropdown-item" href="logout.jsf">Logout</a>
+			  </div>
+		  </div>
+        </li>
+        <li class="nav-item">
+       		  <div class="btn-group">
+  				<button type="button" style="background-color:#343a40 ; border-color:#343a40 ; color:rgba(255,255,255,.5) ;" class="btn btn-secondary dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">About us</button>
+  				<div class="dropdown-menu dropdown-menu-right" >
+			    <a class="dropdown-item" href="#">About</a>
+			    <a class="dropdown-item" href="#">Contact</a>
+			    <a class="dropdown-item" href="#">How to use</a>
+			  </div>
+		  </div>
+        </li>
+      </ul>
+    </div>
+</nav>
